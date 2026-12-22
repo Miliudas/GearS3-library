@@ -1,0 +1,21 @@
+       LANGUAGE — ENGLISH
+
+Stopwatch 19.4.33 by Samsung Electronics Co., Ltd.​
+For the Gear S3 series
+
+Use your Samsung Gear as a stopwatch.
+It measures the amount of elapsed time with this app.
+
+- It records up to 99 elapsed time
+- It includes a basic lap timer
+
+        ЯЗЫК — РУС
+
+Секундомер 19.4.33 производства Samsung Electronics Co., Ltd.
+Для серии Gear S3
+
+Используйте свои часы Samsung Gear в качестве секундомера.
+Это приложение измеряет прошедшее время.
+
+- Записывает до 99 секунд прошедшего времени.
+- Включает в себя базовый таймер кругов.

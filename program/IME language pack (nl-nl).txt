@@ -1,0 +1,14 @@
+       LANGUAGE — ENGLISH
+
+IME language pack (nl-nl) for Gear Watch 1.0.0 by Samsung Electronics Co., Ltd.​
+
+Dutch (nl-nl) language pack for the built-in on-screen keyboard of the Samsung Gear S3. Enables typing with a Dutch layout, predictive text, and autocorrect (T9). Not needed if you don't use Dutch—doesn't affect other languages or watch performance.
+
+        ЯЗЫК — РУС
+
+Языковой пакет IME (nl-nl) для Gear Watch 1.0.0 от Samsung Electronics Co., Ltd.
+Для серии Gear S3
+
+Это языковой пакет нидерландского (голландского) языка (nl-nl) для встроенной экранной клавиатуры часов Samsung Gear S3.
+
+Нужен он только для того, чтобы печатать текст на часах с нидерландской раскладкой, подсказками и автоисправлением (T9). Если ты не пользуешься нидерландским языком — смело проходи мимо, на работу часов или других языков он никак не влияет.

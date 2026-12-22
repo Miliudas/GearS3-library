@@ -1,0 +1,55 @@
+       LANGUAGE — ENGLISH
+
+Find My Phone 4.0.11 by Samsung Electronics Co., Ltd.​​
+For the Gear S3 series
+
+The Find My Phone “Locate phone” service ended on March 15, 2021.
+
+If you misplace the mobile device, the Gear can help you find it.
+1. Tap Find My Phone on the Apps screen.
+2. Tap Start.
+The mobile device emits sounds and turns on the screen.
+3. Drag Stop outside the large circle on the mobile device, or tap Stop on the Gear.
+
+Find the mobile device location.
+- Tap "More button" and tap "Locate phone".
+Shows the current location of your device.
+- Tap "More button" and tap "Last location".
+Shows the last known location of your device.
+
+The following permissions are required for the app service. For optional permissions, the default functionality of the service is turned on, but not allowed.
+[Required permissions]
+- N/A
+[Optional permissions]
+- Phone Location : Purpose of using 'Locate Phone'
+
+If your system software version is lower than Tizen 4.0, please update the software to configure App permissions.
+Previously allowed permissions can be reset on Apps menu in device settings after software update.
+
+        ЯЗЫК — РУС
+
+Приложение Find My Phone 4.0.11 от Samsung Electronics Co., Ltd.
+Для серии Gear S3
+
+Сервис «Найти телефон» (Locate phone) был закрыт 15 марта 2021 года.
+
+Если вы потеряли мобильное устройство, Gear поможет вам его найти.
+1. Нажмите «Найти телефон» на экране приложений.
+2. Нажмите «Старт».
+Мобильное устройство издаст звуки и включит экран.
+3. Перетащите кнопку «Стоп» за пределы большого круга на мобильном устройстве или нажмите кнопку «Стоп» на Gear.
+
+Найдите местоположение мобильного устройства.
+- Нажмите кнопку «Ещё» и выберите «Найти телефон».
+Отобразится текущее местоположение вашего устройства.
+- Нажмите кнопку «Ещё» и выберите «Последнее местоположение».
+Отобразится последнее известное местоположение вашего устройства.
+
+Для работы сервиса приложения требуются следующие разрешения. Для дополнительных разрешений функциональность сервиса по умолчанию включена, но не разрешена.
+[Требуемые разрешения]
+- Не применимо
+[Дополнительные разрешения]
+- Местоположение телефона: Назначение использования «Найти телефон».
+
+Если версия вашего системного программного обеспечения ниже Tizen 4.0, обновите программное обеспечение, чтобы настроить разрешения приложения.
+Ранее предоставленные разрешения можно сбросить в меню «Приложения» в настройках устройства после обновления программного обеспечения.
