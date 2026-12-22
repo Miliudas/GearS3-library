@@ -1,0 +1,21 @@
+       LANGUAGE — ENGLISH
+
+Gear VR Controller 1.5.0 by Samsung Electronics Co., Ltd.​
+For the Gear S3 series
+
+Control the Samsung Gear VR more easily with your Gear.
+The VR Controller app allows you to control your Gear VR using the Gear on your wrist, so you don't need to raise your right hand over your shoulder anymore.
+
+1. When you dock your mobile in your Gear VR, VR Controller can be set to run automatically.
+2. The bezel can be used to control one function, such as volume, horizontal scrolling, or vertical scrolling.
+
+        ЯЗЫК — РУС
+
+Контроллер Gear VR 1.5.0 от Samsung Electronics Co., Ltd.
+Для серии Gear S3
+
+Управляйте Samsung Gear VR проще с помощью вашего Gear.
+Приложение VR Controller позволяет управлять Gear VR с помощью устройства на запястье, поэтому вам больше не нужно поднимать правую руку через плечо.
+
+1. При подключении мобильного телефона к Gear VR приложение VR Controller можно настроить на автоматическое выполнение.
+2. Безель можно использовать для управления одной функцией, например, громкостью, горизонтальной или вертикальной прокруткой.

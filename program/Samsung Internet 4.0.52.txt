@@ -1,0 +1,195 @@
+       LANGUAGE — ENGLISH
+
+Samsung Internet for Galaxy Watch 4.0.52 by Samsung Electronics Co., Ltd.​
+For the Gear S3 series
+
+Samsung Internet for Galaxy Watch app lets you browse the web and enjoy contents in an immersive environment.
+
+[Supported Platform and Devices ]
+
+Tizen 3.0 : Gear Sport, Gear S3 Solis ( BT & LTE )
+Tizen 4.0 : Galaxy Watch Active 2, Galaxy Watch Active, Galaxy Watch, Gear Sports, Gear S3 Solis
+
+[Supported Features]
+
+Preset bookmarks, Featured contents & Search engines for Global and Korea regions for easy access.
+
+Bookmarks: Add Bookmark, Rename, Delete Bookmark with immersive UI.
+
+Easy View Solution for Smart watches
+
+Featured search engines:
+
+Global: Google,TMdb
+Korea: Naver, Bugs Music
+
+Quick search with Voice and Text input.
+
+Samsung Internet Widget on Home screen:
+
+Easier way to add & view sites on Home Widget screen.Get updated contents at periodic interval.
+
+Remote Login: Easy login to social networking sites with credentials entered from Android Login Companion App.
+
+Show on Phone: Option to view /open current page, on Android Companion device.
+
+Page Load progress bar,
+
+Multilevel Zoom with Bezel.
+
+Pinch to Zoom and Double tap to Zoom for better viewing
+
+Panning Movement of Webpage: Drag Top Left or Top Right to view content beyond the screen
+
+Smooth scrolling with Touch and Bezel.
+
+Edge effect to indicate end of the content
+
+Customized Media Play for circular screen, Volume controller with Bezel: User can enjoy playing the media file on full screen.
+
+Settings: To delete personal data (cookies, location info, and password) and app version info.
+
+Low footprint < 3 MB,
+
+Works with Wi-Fi , BT connection and LTE Connection , ( Included for Gear S3 LTE Devices. )
+
+The following permissions are required for the app service. For optional permissions, the default functionality of the service is turned on, but not allowed.
+
+[Required permissions]
+
+- None
+
+[Optional permissions]
+
+- Location : Permission to access the location to the web pages where current location is acquired with user's consent
+- Recorder : Permission to access the recorder to enable the Voice Search in URL Bar
+
+If your system software version is lower than Tizen 4.0, please update the software to configure App permissions.
+Previously allowed permissions can be reset on Apps menu in device settings after software update.
+
+[Optional feature]
+
+This App requires additional companion app to be installed in the connected Android Device (optional)
+to do remote login on Paired mobile device only for particular websites.
+Please download from :
+http://www.samsungapps.com/appquery/appDetail.as?appId=com.sec.android.watchweb
+
+[WHAT'S NEW ]
+
+3.0.3 ==> ( Included LTE Data Network support for Gear S3 LTE Devices. )
+
+4.0.22 ==> Improvised App for Tizen 4.0 Platform , included Easy View Solution for Smart watches.
+World’s first wearable web solution for Smart watches, which transforms web pages to provide best possible user experience and desirability of browsing.
+(supported only on Tizen 4.0 and above )
+
+4.0.28, 3.0.7 ==> Battery issue on Widget solved, URL Bar support to manually enter URL's to visit or search via Voice Search, Made the additional companion app download as optional instead of mandatory.
+
+4.0.37, 3.0.7 ==> Pulse Model Release.
+
+4.0.39, 3.0.7 ==> Fixed Galileo and POP Gear One UI issue related to theme and bezel interaction.
+
+4.0.43, 3.0.7 ==> Renaissance Model Release and fixed Galaxy Watch One UI issue and some crash issue.
+
+4.0.45, 3.0.7 ==> Renaissance Model Release and fixed Galaxy Watch One UI issue, Galaxy watch VOC issues and some crash issue.
+
+4.0.51, 3.0.7 ==> Renaissance Model Release and fixed Galaxy Watch One UI issue, Galaxy watch VOC issues and some login issue.
+
+5.0.3, 4.0.51, 3.0.7 ==> Noblesse Model Release and fixed Renaissance & Galaxy Watch One UI issue, Galaxy watch VOC issues and some login issue.
+
+        ЯЗЫК — РУС
+
+Приложение Samsung Internet для Galaxy Watch 4.0.52 от Samsung Electronics Co., Ltd.
+Для серии Gear S3
+
+Приложение Samsung Internet для Galaxy Watch позволяет просматривать веб-страницы и наслаждаться контентом в захватывающей обстановке.
+
+[Поддерживаемые платформы и устройства]
+
+Tizen 3.0: Gear Sport, Gear S3 Solis (BT и LTE)
+Tizen 4.0: Galaxy Watch Active 2, Galaxy Watch Active, Galaxy Watch, Gear Sports, Gear S3 Solis
+
+[Поддерживаемые функции]
+
+Предустановленные закладки, рекомендуемый контент и поисковые системы для глобального и корейского регионов для удобного доступа.
+
+Закладки: добавление, переименование, удаление закладок с помощью удобного пользовательского интерфейса.
+
+Простое решение для просмотра на умных часах.
+
+Рекомендуемые поисковые системы:
+
+глобальный: Google, TMdb;
+корейский: Naver, Bugs Music.
+
+Быстрый поиск с помощью голосового и текстового ввода.
+
+Виджет Samsung Internet на главном экране:
+
+более простой способ добавления и просмотра сайтов на главном экране виджета. Получайте обновленный контент с периодической периодичностью.
+
+Удаленный вход: простой вход в социальные сети с помощью учетных данных, введенных из приложения Android Login Companion.
+
+Отображение на телефоне: возможность просмотра/открытия текущей страницы на устройстве Android Companion.
+
+Индикатор загрузки страницы,
+
+многоуровневое масштабирование с рамкой.
+
+Масштабирование с помощью жеста «щипок» и двойное касание для лучшего просмотра.
+
+Панорамирование веб-страницы: перетащите в верхний левый или верхний правый угол, чтобы просмотреть контент за пределами экрана.
+
+Плавная прокрутка с помощью сенсорного управления и рамки.
+
+Эффект края для обозначения конца контента
+
+. Настраиваемое воспроизведение мультимедиа для круглого экрана, регулятор громкости с рамкой: пользователь может воспроизводить медиафайл в полноэкранном режиме.
+
+Настройки: для удаления личных данных (файлы cookie, информация о местоположении и пароль) и информации о версии приложения.
+
+Низкий размер < 3 МБ,
+
+работает с Wi-Fi, Bluetooth и LTE (включено для устройств Gear S3 LTE).
+
+Для работы приложения требуются следующие разрешения. Для дополнительных разрешений функциональность службы по умолчанию включена, но не разрешена.
+
+[Необходимые разрешения]
+
+- Нет
+
+[Дополнительные разрешения]
+
+- Местоположение: Разрешение на доступ к местоположению веб-страниц, где определяется текущее местоположение пользователя с его согласия.
+- Диктофон: Разрешение на доступ к диктофону для включения голосового поиска в адресной строке.
+
+Если версия вашего системного программного обеспечения ниже Tizen 4.0, обновите программное обеспечение, чтобы настроить разрешения приложения.
+Ранее предоставленные разрешения можно сбросить в меню «Приложения» в настройках устройства после обновления программного обеспечения.
+
+[Дополнительная функция] Для удаленного входа в систему на сопряженном мобильном устройстве только для определенных веб-сайтов
+
+требуется установить дополнительное сопутствующее приложение на подключенном устройстве Android (необязательно) . Загрузите его по ссылке:
+
+
+http://www.samsungapps.com/appquery/appDetail.as?appId=com.sec.android.watchweb
+
+[ЧТО НОВОГО]
+
+3.0.3 ==> (Добавлена ​​поддержка сети передачи данных LTE для устройств Gear S3 LTE.)
+
+4.0.22 ==> Улучшено приложение для платформы Tizen 4.0, добавлено решение Easy View для умных часов.
+Первое в мире носимое веб-решение для умных часов, которое преобразует веб-страницы для обеспечения наилучшего пользовательского опыта и удобства просмотра.
+(поддерживается только на Tizen 4.0 и выше)
+
+4.0.28, 3.0.7 ==> Решена проблема с батареей в виджете, добавлена ​​поддержка адресной строки для ручного ввода URL-адресов для посещения или поиска с помощью голосового поиска, дополнительная загрузка сопутствующего приложения стала необязательной, а не обязательной.
+
+4.0.37, 3.0.7 ==> Выпуск модели Pulse.
+
+4.0.39, 3.0.7 ==> Исправлена ​​проблема с пользовательским интерфейсом Galileo и POP Gear One, связанная с взаимодействием темы и безеля.
+
+4.0.43, 3.0.7 ==> Выпуск модели Renaissance и исправлена ​​проблема с пользовательским интерфейсом Galaxy Watch One, а также некоторые проблемы со сбоями.
+
+4.0.45, 3.0.7 ==> Выпуск модели Renaissance и исправлена ​​проблема с пользовательским интерфейсом Galaxy Watch One, проблемы с голосовым оповещением Galaxy Watch и некоторые проблемы со сбоями.
+
+4.0.51, 3.0.7 ==> Выпуск модели Renaissance и исправлена ​​проблема с пользовательским интерфейсом Galaxy Watch One, проблемы с голосовым оповещением Galaxy Watch и некоторые проблемы со входом в систему.
+
+5.0.3, 4.0.51, 3.0.7 ==> Выпуск модели Noblesse и исправлена ​​проблема с пользовательским интерфейсом Renaissance и Galaxy Watch One, проблемы с голосовым оповещением Galaxy Watch и некоторые проблемы со входом в систему.

@@ -1,0 +1,21 @@
+       LANGUAGE — ENGLISH
+
+Samsung Flow 1.1.6 by Samsung Electronics Co., Ltd.​
+For the Gear S3 series
+
+Unlock and Sign in to your Tablet/PC using your Samsung Gear.
+Using Gear to unlock Tablet/PC, you can also view notifications on your phone and check the flow history of your shared content.
+If you have connected your phone to your Tablet/PC, you can make a multiple devices connection, when you agree to use your connected devices via your tablet/PC. If you don't agree connection between your devices at set up, you can follow the steps below to make a multiple device connection. Samsung Flow on the phone [More] – [Manage Device]– select [Device name] – Gear Authentication
+
+* If you turn on Simple unlock on your gear, you can sign in to your Tablet/PC with single steps (Enter any key, mouse click)
+
+        ЯЗЫК — РУС
+
+Samsung Flow 1.1.6 от Samsung Electronics Co., Ltd.
+Для серии Gear S3
+
+Разблокируйте и войдите в свой планшет/ПК с помощью Samsung Gear.
+Используя Gear для разблокировки планшета/ПК, вы также можете просматривать уведомления на телефоне и проверять историю обмена контентом.
+Если вы подключили телефон к планшету/ПК, вы можете установить соединение между несколькими устройствами, если согласитесь использовать подключенные устройства через планшет/ПК. Если вы не согласитесь на соединение между устройствами при настройке, выполните следующие шаги для установления соединения между несколькими устройствами. Samsung Flow на телефоне [Дополнительно] – [Управление устройством] – выберите [Имя устройства] – Аутентификация Gear
+
+* Если вы включите простую разблокировку на Gear, вы сможете войти в свой планшет/ПК в один шаг (нажмите любую клавишу, щелкните мышью).
