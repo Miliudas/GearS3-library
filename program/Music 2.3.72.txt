@@ -1,0 +1,32 @@
+       LANGUAGE — ENGLISH
+Music 2.3.72 by Samsung Electronics Co., Ltd.​
+For the Gear S3 series
+
+As specialized for Galaxy Watch series, Music Player supports powerful music play functions and UIs.
+- Plays music saved on watch.
+- Controls music saved on smart phone, which is connected with watch.
+
+* App version details
+- v2.3.60 ~ v2.3.71 : Galaxy Watch, Galaxy Watch Active, Galaxy Watch Active2 (Tizen OS 4.0.0.5 or later)
+- v2.2.5 ~ v2.2.6 : Gear S3, Gear Sport, Galaxy Watch (Tizen OS 4.0.0.0 ~ 4.0.0.4)
+- v0.3.53 : Gear S2, Gear S3 (lower than Tizen OS 4.0.0.0)
+
+[Mandatory Permission]
+- Storage : Access storage to store and play music files
+
+        ЯЗЫК — РУС
+
+Музыка 2.3.72 от Samsung Electronics Co., Ltd.
+Для серии Gear S3
+
+Специально разработанный для серии Galaxy Watch, музыкальный плеер поддерживает мощные функции воспроизведения музыки и пользовательский интерфейс.
+- Воспроизводит музыку, сохраненную на часах.
+- Управляет музыкой, сохраненной на смартфоне, подключенном к часам.
+
+* Информация о версиях приложения
+: - v2.3.60 ~ v2.3.71: Galaxy Watch, Galaxy Watch Active, Galaxy Watch Active2 (Tizen OS 4.0.0.5 или более поздняя версия)
+- v2.2.5 ~ v2.2.6: Gear S3, Gear Sport, Galaxy Watch (Tizen OS 4.0.0.0 ~ 4.0.0.4)
+- v0.3.53: Gear S2, Gear S3 (версии ниже Tizen OS 4.0.0.0)
+
+[Обязательные разрешения]
+- Хранилище: Доступ к хранилищу для хранения и воспроизведения музыкальных файлов

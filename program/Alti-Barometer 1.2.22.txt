@@ -1,0 +1,57 @@
+       LANGUAGE — ENGLISH
+
+Alti-Barometer 1.2.22 by Samsung Electronics Co., Ltd.​
+For the Gear S3 series
+
+Enjoy Galaxy Watch and Samsung Gear more usefully via Alti-barometer which can measure altitude and atmospheric pressure during leisure activity such as hiking, camping and etc.
+
+- Altimeter
+. The altimeter measures altitude with an internal pressure sensor and a sea level air pressure reference
+is taken either automatically or manually.
+. For accurate calibration, the altimeter uses GPS and a data connection to get a sea level air pressure
+reference from The Weather Company, an IBM Business. Make sure you've got a good signal when taking a reading
+. A Handy chart shows all altitude changes over the course of the previous 6 hours.
+
+- Barometer
+. The barometer measures atmospheric pressure with an internal sensor.
+. A Handy chart shows all atmospheric pressure changes over the course of the previous 6 hours.
+. Pressure indicator is shown underneath the atmospheric pressure graph. This indicator shows
+whether pressure levels are rising, falling or holding steady.
+
+- Pressure alerts
+. You can choose to receive a pressure alert when atmospheric pressure levels drop more than
+4hPa within a 3-hour period.
+
+* Information such as data and alert related to altitude and atmospheric pressure may not be suitable, accurate, complete or reliable.
+
+* If your system software version is lower than Tizen 4.0, please update the software to configure App permissions.
+Previously allowed permissions can be reset on Apps menu in device settings after software update.
+
+        ЯЗЫК — РУС
+
+Альти-барометр 1.2.22 производства Samsung Electronics Co., Ltd.
+Для серии Gear S3
+
+Используйте Galaxy Watch и Samsung Gear с большей пользой благодаря альтиметру, который измеряет высоту и атмосферное давление во время активного отдыха, такого как походы, кемпинг и т. д.
+
+— Альтиметр
+. Альтиметр измеряет высоту с помощью встроенного датчика давления, а эталонное значение атмосферного давления на уровне моря
+берется автоматически или вручную.
+Для точной калибровки альтиметр использует GPS и передачу данных для получения
+эталонного значения атмосферного давления на уровне моря от компании The Weather Company, подразделения IBM. Убедитесь, что у вас хороший сигнал при снятии показаний
+. Удобный график показывает все изменения высоты за предыдущие 6 часов.
+
+— Барометр
+. Барометр измеряет атмосферное давление с помощью встроенного датчика.
+Удобный график показывает все изменения атмосферного давления за предыдущие 6 часов.
+Индикатор давления отображается под графиком атмосферного давления. Этот индикатор показывает
+, повышается, понижается или остается стабильным уровень давления.
+
+— Оповещения о давлении
+. Вы можете выбрать получение оповещения о давлении, когда уровень атмосферного давления падает более чем
+на 4 гПа в течение 3 часов.
+
+* Информация, такая как данные и оповещения, касающиеся высоты и атмосферного давления, может быть неточной, неполной или недостоверной.
+
+* Если версия вашего системного программного обеспечения ниже Tizen 4.0, обновите программное обеспечение, чтобы настроить разрешения для приложений.
+Ранее разрешенные разрешения можно сбросить в меню приложений в настройках устройства после обновления программного обеспечения.
