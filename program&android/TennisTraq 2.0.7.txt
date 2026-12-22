@@ -1,0 +1,37 @@
+       LANGUAGE — ENGLISH
+
+TennisTraq 2.0.7 by Samsung R&D Institute India-Bangalore Pvt. Ltd​
+For the Gear S3 series
+
+View and improve your tennis game like never before with the TennisTraq app (formerly Tennis Tutor)
+Forget racquet mounts, forget standalone devices. Now turn your smartphone and smartwatch into a SmartCoach. Download the TennisTraq app on your android device and Gear-S2 paired with it. Strap on the Gear-S2 and you are set to track, store and analyze your game.
+
+Sensors present on the Gear-S2 capture your game and help you analyze your performance on and off the court.
+Pair the gear with phone and swing to get instant analysis or store your games to view and analyze them later.
+
+Create multiple profiles. Play as guest or login with your username to access your personalized sessions.
+
+Dissect and understand your game with a series of stats (Last played shot, Shot distribution, racquet speeds, Active and rest time, etc.) provided by the app.
+
+Recap and re-live the exiting moments of the game by going through your top 5 longest rallies.
+
+TennisTraq app is a companion app. Download android application 'TennisTraq' from https://play.google.com/store/apps/details?id=com.smartsports.tennistutorui , to start tracking your tennis game.
+
+        ЯЗЫК — РУС
+
+TennisTraq 2.0.7 от Samsung R&D Institute India-Bangalore Pvt. Ltd.
+Для серии Gear S3
+
+С помощью приложения TennisTraq (ранее Tennis Tutor) вы сможете отслеживать и улучшать свою игру в теннис как никогда раньше.
+Забудьте о креплениях для ракеток, забудьте об отдельных устройствах. Теперь вы можете превратить свой смартфон и умные часы в «умного тренера». Загрузите приложение TennisTraq на свое устройство Android и подключите к нему часы Gear-S2. Наденьте Gear-S2, и вы сможете отслеживать, сохранять и анализировать свою игру.
+
+Датчики на Gear-S2 фиксируют вашу игру и помогают анализировать вашу производительность на корте и за его пределами.
+Подключите часы к телефону и сделайте замах для мгновенного анализа или сохраните свои игры для просмотра и анализа позже.
+
+Создавайте несколько профилей. Играйте как гость или войдите в систему под своим именем пользователя, чтобы получить доступ к персонализированным тренировкам.
+
+Анализируйте и понимайте свою игру с помощью ряда статистических данных (последний сыгранный удар, распределение ударов, скорость ракетки, активное и время отдыха и т. д.), предоставляемых приложением.
+
+Вспомните и переживите захватывающие моменты игры, просмотрев 5 самых длинных розыгрышей.
+
+Приложение TennisTraq — это сопутствующее приложение. Загрузите приложение для Android «TennisTraq» по ссылке https://play.google.com/store/apps/details?id=com.smartsports.tennistutorui , чтобы начать отслеживать свою теннисную игру.

@@ -1,0 +1,37 @@
+       LANGUAGE — ENGLISH
+
+ShuttleTraq 1.0.4 by Samsung R&D Institute India-Bangalore Pvt. Ltd​
+For the Gear S3 series
+
+View and improve your Shuttle game like never before with the ShuttleTraq app.
+Forget racquet mounts, forget standalone devices. Now turn your smartphone and smartwatch into a SmartCoach. Download the ShuttleTraq app on your android device and Gear-S2 paired with it. Strap on the Gear-S2 and you are set to track, store and analyze your game.
+
+Sensors present on the Gear-S2 capture your game and help you analyze your performance on and off the court.
+Pair the gear with phone and swing to get instant analysis or store your games to view and analyze them later.
+
+Create multiple profiles. Play as guest or login with your username to access your personalized sessions.
+
+Dissect and understand your game with a series of stats (Last played shot, Shot distribution, shot power, Active and rest time, etc.) provided by the app.
+
+Recap and re-live the exiting moments of the game by going through summary of your previously played games.
+
+ShuttleTraq app is a companion app. Download android application 'ShuttleTraq' from https://play.google.com/store/apps/details?id=com.smartsports.shuttletraq.shuttletraq , to start tracking your Shuttle game.
+
+        ЯЗЫК — РУС
+
+ShuttleTraq 1.0.4 от Samsung R&D Institute India-Bangalore Pvt. Ltd.
+Для серии Gear S3
+
+С помощью приложения ShuttleTraq вы сможете отслеживать и улучшать свою игру на корте ShuttleTraq.
+Забудьте о креплениях для ракеток, забудьте об автономных устройствах. Теперь вы можете превратить свой смартфон и умные часы в «умного тренера». Загрузите приложение ShuttleTraq на свое устройство Android и подключите к нему часы Gear-S2. Наденьте Gear-S2, и вы сможете отслеживать, сохранять и анализировать свою игру.
+
+Датчики на Gear-S2 фиксируют вашу игру и помогают анализировать вашу производительность на корте и за его пределами.
+Подключите часы к телефону и сделайте замах для мгновенного анализа или сохраните свои игры для просмотра и анализа позже.
+
+Создавайте несколько профилей. Играйте как гость или войдите в систему под своим именем пользователя, чтобы получить доступ к персонализированным тренировкам.
+
+Анализируйте и понимайте свою игру с помощью ряда статистических данных (последний удар, распределение ударов, мощность удара, активное и время отдыха и т. д.), предоставляемых приложением.
+
+Вспоминайте и переживайте захватывающие моменты игры, просматривая сводку ранее сыгранных матчей.
+
+Приложение ShuttleTraq — это сопутствующее приложение. Загрузите приложение для Android 'ShuttleTraq' по ссылке https://play.google.com/store/apps/details?id=com.smartsports.shuttletraq.shuttletraq , чтобы начать отслеживать свои результаты в бадминтоне.
