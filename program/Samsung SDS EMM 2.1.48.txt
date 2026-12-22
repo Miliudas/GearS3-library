@@ -1,0 +1,35 @@
+       LANGUAGE — ENGLISH
+
+Samsung SDS EMM 2.1.48 by SDS​
+For the Gear S3 series
+
+Samsung SDS EMM (Enterprise Mobility Management) is a business/enterprise application developed by Samsung SDS for Tizen-based smartwatches (such as the Gear S3 series).
+
+What it does:
+
+Centralized Management: Enables corporate IT administrators to manage and monitor employees' wearable devices connected to a company network.
+
+Security: Enforces company security policies, manages device restrictions, and supports remote lock or data wipe if a watch is lost or stolen.
+
+App Deployment: Allows organizations to distribute and update internal work applications on the wearable.
+
+Do regular users need it?
+No. Without access to a company's corporate EMM server/license, this app serves no practical purpose for personal use.
+
+        ЯЗЫК — РУС
+
+Samsung SDS EMM 2.1.48 от SDS
+Для серии Gear S3
+
+Samsung SDS EMM (Enterprise Mobility Management — управление корпоративной мобильностью) — это корпоративное (бизнес-) приложение, разработанное подразделением Samsung SDS для умных часов на базе ОС Tizen (в данном случае серии Gear S3).
+
+Зачем оно нужно:
+
+Корпоративный контроль: позволяет IT-администраторам компаний централизованно управлять носимыми устройствами сотрудников, подключёнными к корпоративной сети.
+
+Безопасность: настройка политик безопасности, шифрование данных, удалённая блокировка или сброс устройства (wipe) в случае утери.
+
+Управление приложениями: развёртывание и обновление внутренних рабочих программ на часах.
+
+Нужно ли оно обычному пользователю?
+Нет. Без подключения к корпоративному серверу компании (EMM-консоли) приложение для личного использования бесполезно.

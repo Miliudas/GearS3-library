@@ -1,0 +1,33 @@
+       LANGUAGE — ENGLISH
+
+Samsung ARTIK Cloud 2.1.1 by Strategy Innovation Center SSIC
+For the Gear S3 series
+
+Samsung ARTIK Cloud application helps you remote control your devices registered on the ARTIK Cloud platform. This application create also a new device for your Gear S2/S3 on the ARTIK Cloud platform to report sensor data such as: steps, activity, heart rate...
+
+Before installation, please make sure:
+- Your phone has the latest version of Samsung Gear app (you can update it form Galaxy Apps or Play Store).
+- Your Gear S2/S3 has the latest firmware (you can update it from the watch itself: Home > Settings > Gear Info).
+
+To authenticate on ARTIK Cloud:
+- Open the ARTIK Cloud standalone app on your watch. It will display a code.
+- Open this link: https://artik.cloud/go on a mobile/desktop browser and authenticate with your account then enter the code displayed in the watch.
+- You will have to select or create an ARTIK Cloud device for your watch, that will report the sensors data.
+It will be created automatically, if there is no Samsung Gear SX device on your ARTIK Cloud account.
+
+        ЯЗЫК — РУС
+
+Samsung ARTIK Cloud 2.1.1 от Strategy Innovation Center SSIC
+Для серии Gear S3
+
+Приложение Samsung ARTIK Cloud помогает удаленно управлять устройствами, зарегистрированными на платформе ARTIK Cloud. Это приложение также создает новое устройство для ваших часов Gear S2/S3 на платформе ARTIK Cloud для передачи данных с датчиков, таких как: шаги, активность, частота сердечных сокращений и т.д.
+
+Перед установкой убедитесь, что:
+- На вашем телефоне установлена ​​последняя версия приложения Samsung Gear (вы можете обновить его из Galaxy Apps или Play Store).
+- На ваших часах Gear S2/S3 установлена ​​последняя версия прошивки (вы можете обновить ее с самих часов: Главный экран > Настройки > Информация о Gear).
+
+Для аутентификации в ARTIK Cloud:
+- Откройте автономное приложение ARTIK Cloud на ваших часах. Оно отобразит код.
+- Откройте эту ссылку: https://artik.cloud/go в мобильном/настольном браузере и авторизуйтесь с помощью своей учетной записи, затем введите код, отображаемый на часах.
+- Вам нужно будет выбрать или создать устройство ARTIK Cloud для ваших часов, которое будет передавать данные с датчиков.
+Оно будет создано автоматически, если в вашей учетной записи ARTIK Cloud нет устройства Samsung Gear SX.

@@ -1,0 +1,23 @@
+       LANGUAGE — ENGLISH
+
+Money Management Pro 1.0.0 by Samsung Vietnam Mobile R&D Center​
+For the Gear S3 series
+
+Money Management Pro can help you to manage your payments by using wearable. It's very convenient and prompt.
+Feature:
+- To Add, Edit, Delete your transactions.
+- To view promptly income, expense and balance in a month.
+- Tracking detail transactions in a month.
+- Tracking expenses and incomes by day, month as well as by categories
+
+        ЯЗЫК — РУС
+
+Приложение Money Management Pro 1.0.0 от научно-исследовательского центра Samsung Vietnam Mobile.
+Для серии Gear S3
+
+Приложение Money Management Pro поможет вам управлять платежами с помощью носимого устройства. Это очень удобно и быстро.
+Функции:
+- Добавление, редактирование и удаление транзакций.
+- Быстрый просмотр доходов, расходов и баланса за месяц.
+- Отслеживание подробных транзакций за месяц.
+- Отслеживание расходов и доходов по дням, месяцам, а также по категориям.

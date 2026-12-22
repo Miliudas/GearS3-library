@@ -1,0 +1,27 @@
+       LANGUAGE — ENGLISH
+
+BeFearless for Gear 1.0.1 by Samsung Electronics Co., Ltd.​
+For the Gear S3 series
+
+This application is developed for measures HRV.
+This application measures HRV through operation with "BeFearless Plug-in" at Google Play.
+
+Usage is as follows.
+step1. Run the "BeFearless for Gear" app.
+step2. Run the "BeFearless Plug-in" of the smartphone.
+step3. When you touch the touch screen of the executed "BeFearless Plug-in", "BeFearless for Gear" app HRV measurement starts.
+Measured HRV values are transfer to the "BeFearless Plug-in".
+
+        ЯЗЫК — РУС
+
+BeFearless для Gear 1.0.1 от Samsung Electronics Co., Ltd.
+Для серии Gear S3
+
+Это приложение разработано для измерения вариабельности сердечного ритма (ВСР).
+Измерение ВСР осуществляется с помощью плагина "BeFearless" из Google Play.
+
+Инструкция по использованию:
+шаг 1. Запустите приложение "BeFearless for Gear".
+шаг 2. Запустите плагин "BeFearless" на смартфоне.
+шаг 3. При касании сенсорного экрана запущенного плагина "BeFearless" начинается измерение ВСР в приложении "BeFearless for Gear".
+Измеренные значения ВСР передаются в плагин "BeFearless".

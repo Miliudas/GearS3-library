@@ -1,0 +1,35 @@
+       LANGUAGE — ENGLISH
+
+SOS CALL 1.0.0 by Samsung Vietnam Mobile R&D Center
+For the Gear S3 series
+
+SOS is the application which will help user to send quickly SOS signal; when user setting previously list emergency contacts, user can call or message quickly SOS signal to their relatives know.
+Features:
+- Alert by SOS button
+Choose elert type: Ring & Light, Light, Ring.
+Choose elert period: always, 5 seconds, 10 seconds.
+- Call and Message
+Call a contact you choose and send sms
+Send message quickly to list contact.
+Delivered message includes your current position.
+- Using rotating benzel to call or send sms
+- Setting previously list emergency contacts.
+- Call quickly and send sms by using motion. (motion fast)
+
+        ЯЗЫК — РУС
+
+SOS CALL 1.0.0 от научно-исследовательского центра Samsung Vietnam Mobile.
+Для серии Gear S3
+
+SOS — это приложение, которое поможет пользователю быстро отправить сигнал SOS; предварительно задав список экстренных контактов, пользователь может быстро позвонить или отправить сообщение с сигналом SOS своим родственникам.
+Функции:
+- Оповещение кнопкой SOS.
+Выберите тип оповещения: Звонок и свет, Свет, Звонок.
+Выберите период оповещения: всегда, 5 секунд, 10 секунд.
+- Звонок и сообщение.
+Позвоните выбранному контакту и отправьте SMS.
+Быстро отправьте сообщение контакту из списка.
+В доставленном сообщении будет указано ваше текущее местоположение.
+- Использование вращающейся кнопки для звонка или отправки SMS.
+- Предварительно задав список экстренных контактов.
+- Быстрый звонок и отправка SMS с помощью движения (быстрое движение).
