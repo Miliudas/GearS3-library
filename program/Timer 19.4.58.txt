@@ -1,0 +1,25 @@
+       LANGUAGE — ENGLISH
+
+Timer 19.4.58 by Samsung Electronics Co., Ltd.​
+For the Gear S3 series
+
+Use Samsung Gear as timer.
+It counts down from a specified time interval you set and alarms when the time interval has expired.
+
+- It allows you to set the time interval
+- It alarms when the time interval is expired
+
+※ Alarm will be "vibration" only if it's muted
+
+        ЯЗЫК — РУС
+
+Таймер 19.4.58 производства Samsung Electronics Co., Ltd.
+Для серии Gear S3
+
+Используйте Samsung Gear в качестве таймера.
+Он отсчитывает время с заданного вами интервала и подает звуковой сигнал по истечении этого интервала.
+
+- Позволяет установить интервал времени
+- Подает звуковой сигнал по истечении интервала времени
+
+※ Если звук будильника отключен, он будет вибрировать.

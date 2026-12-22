@@ -1,0 +1,21 @@
+       LANGUAGE — ENGLISH
+
+World Clock 21.1.55 by Samsung Electronics Co., Ltd.​
+For the Gear S3 series
+
+Use your Samsung Gear as a world Clock.
+It shows GMT standard time of each city on the world map view.
+
+- World clock widget
+- GMT map view and sunrise/sunset time information
+
+        ЯЗЫК — РУС
+
+Мировые часы 21.01.55 производства Samsung Electronics Co., Ltd.
+Для серии Gear S3
+
+Используйте свои часы Samsung Gear в качестве мировых часов.
+На карте мира отображается стандартное время GMT для каждого города.
+
+- Виджет мировых часов
+- Карта GMT и информация о времени восхода/захода солнца

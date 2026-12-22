@@ -1,0 +1,31 @@
+       LANGUAGE — ENGLISH
+
+Weather 4.3.233 by Samsung Electronics Co., Ltd.​
+For the Gear S3 series
+
+Use the weather information and forecsast on Samsung Gear
+
+- Current temperature, High/low temperature, weather, rainfall possibility and useful life index (eg. UV index)
+
+※ App permissions
+The following permissions are required for the app service. For optional permissions, the default functionality of the service is turned on, but not allowed.
+
+[Required access permissions]
+• Location: Find current city to update weather info by using GPS.
+(GPS is optional.)
+
+        ЯЗЫК — РУС
+
+Погода 4.3.233 от Samsung Electronics Co., Ltd.
+Для серии Gear S3
+
+Используйте информацию о погоде и прогноз погоды на Samsung Gear
+
+— текущая температура, максимальная/минимальная температура, погода, вероятность осадков и индекс полезного срока службы (например, УФ-индекс).
+
+※ Разрешения приложения
+Для работы приложения требуются следующие разрешения. Для дополнительных разрешений функциональность сервиса по умолчанию включена, но не разрешена.
+
+[Необходимые разрешения доступа]
+• Местоположение: Определение текущего города для обновления информации о погоде с помощью GPS.
+(GPS необязателен.)

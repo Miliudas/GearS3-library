@@ -1,0 +1,45 @@
+       LANGUAGE — ENGLISH
+
+Samsung TTS - US English (Female) 1.0.2 by Samsung Electronics Co., Ltd.​
+For the Gear S3 series
+
+Name of App: Samsung TTS - US English (Female)
+
+[Introduction]
+※ For the best performance, please update your Samsung TTS with the latest version
+※ Language pack for samsung Text-to-Speech (TTS)
+TTS (Text-to-Speech) converts written text to speech and it used in applications like S-Voice, S-Health, Talkback etc.
+- Language: US English
+- Voice Type: Female
+
+[Usage]
+1. Push the install button for package installation (Please note that it does not support a launch menu )
+
+2. If you want to check installed language data :
+- change language as US English
+- Settings > Accessbility > Vision > Screen reader (on)
+
+3. Then you can check installed language data.
+
+        ЯЗЫК — РУС
+
+Samsung TTS - US English (Female) 1.0.2 от Samsung Electronics Co., Ltd.
+Для серии Gear S3
+
+Название приложения: Samsung TTS - Американский английский (женский)
+
+[Введение]
+※ Для оптимальной работы обновите Samsung TTS до последней версии.
+※ Языковой пакет для Samsung Text-to-Speech (TTS)
+TTS (Text-to-Speech) преобразует написанный текст в речь и используется в таких приложениях, как S-Voice, S-Health, Talkback и др.
+- Язык: Американский английский
+- Тип голоса: Женский
+
+[Использование]
+1. Нажмите кнопку «Установить» для установки пакета (обратите внимание, что меню запуска не поддерживается).
+
+2. Чтобы проверить установленные языковые данные:
+- измените язык на американский английский
+- Настройки > Доступность > Зрение > Программа чтения с экрана (включена)
+
+3. Затем вы сможете проверить установленные языковые данные.
