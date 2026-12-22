@@ -1,3 +1,45 @@
+       LANGUAGE — ENGLISH
+       
+Air Mouse 1.2.0 by Profilku Mobile [PAID]​
+For the Gear S3 series
+
+Use your watch as gyro motion control mouse pointer
+Connect directly through bluetooth without any installation
+Tested supported device : Android, Windows, MacOS, IOS phone (IOS 13 or newer, turn on AssistiveTouch on phone accessibility setting)
+
+Features :
+
+- 3-Axis gyro motion control
+- Directly connect through bluetooth (Android, PC, or Mac supported), you can add them in this app
+- Handsfree mode on left or right hand, or simply held in hand
+- Lock left click mode (useful for fruit slashing game and rapid fire in some shooting game)
+- Keep screen on mode (brighness will decreased to conserve battery)
+
+FAQ and troubleshooting
+
+Q : My mouse have very SLOW and very LAG, i cant use it
+A : This is because there is an active other wireless activity in your watch / phone. Such as, watch actively using WIFI or playing through wireless headset. Most common problem, the bluetooth search setting in phone still opened after adding a device. Wireless display also can cause this prolem please use cable instead wireless display.
+
+Q : My mouse movement uncontrolable
+A : Choose the right wear mode. And also if it does not work, try disconnect (by pressing back) put your watch in flat surface and then connect again, this will reset gyro reading. Try until you got nice gyro movement.
+
+Q : The app keep shown on the surface everytime, i cant see my watchface
+A : You must exit the app by pressing back button, it is a feature that the app will always stay on top while active
+
+Q : My device not shown in the app when add new bluetooth device
+A : You must enable bluetooth on your new device, and set the device visible / discoverable. There is a setting in your device bluetooth setting (PC/Mac). On android phone just simply open bluetooth setting and start scanning, it is automatically visible for a while.
+
+Q : My device disconnect every several second, i cant use the app
+A : Delete the device from watch and add again, this is sometime happen. To delete device, tap the device name and delete option will shown on top.
+
+Q : I had problem cant connect to Windows 10
+A : Restart Windows usually solve it, if the problem still persist unpair the watch from Windows bluetooth, delete windows device on watch. And then add again.
+
+Q : My question not listed here
+A : Email us at support@profilku.com , we will respond to you as soon as possible
+
+        ЯЗЫК — РУС
+
 Air Mouse 1.2.0 от Profilku Mobile [ПЛАТНО]
 Для серии Gear S3
 
