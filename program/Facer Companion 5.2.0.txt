@@ -1,0 +1,105 @@
+       LANGUAGE — ENGLISH
+
+Facer Companion for Samsung Watches 5.2.0 by Little Labs​
+For the Gear S3 series
+
+IMPORTANT: If you currently have version 4.2.6 or lower of the companion app installed, you'll need to uninstall it from your Gear device before updating. You can check the version by navigating to the settings section in the triple-tap menu.
+
+Facer, the #1 watch face platform is finally available for Samsung Gear S2 & Gear S3 on Tizen!
+
+Installation tips for Gear S3 & Gear S2 users:
+-Download & Install “Facer” app from the Google Play App store
+-Make sure your Gear S3 or Gear S2 is connected with your smartphone through the “Samsung Gear” app & bluetooth is turned on for both your phone and smartwatch
+-Download & Install “Facer Companion for Gear S2 & S3” from the Samsung Galaxy App Store
+-Long press on your Gear S2/S3 smartwatch and scroll to select “Facer” as your chosen watchface
+-Open the Facer App from your phone and enjoy the full Facer experience with over 10,000 watchfaces or create your own using our world-renowned Facer Creator at www.facer.io/creator
+
+Facer is the ultimate smartwatch customization platform. Facer offers everything you need to customize & personalize your Samsung Gear S3/S2 smartwatch, including thousands of free & premium watch faces from leading artists and brands. You can even create your own watch faces and share them with the world using the creator tool. Don’t be default, start customizing your style today!
+
+FEEDBACK & TROUBLESHOOTING
+If you’re having any issues using our app & watch faces or are dissatisfied in any way, please give us a chance to fix it for you before expressing dissatisfaction through ratings.
+-You can send feedback directly to facer-support@little-labs.com
+-If you are enjoying our watch faces, we always appreciate a positive review
+
+-THOUSANDS OF WATCH FACES
+The largest single destination for free and premium faces, there is something for everyone in our vast collection. Explore the newest & most popular watch faces or use the new search feature to discover the perfect watch face for your mood.
+
+TOP BRANDS
+Find premium faces from the world’s leading brands like Tetris, Star Trek, Garfield, Ghostbusters, American Dad & more. There are new brands being added all the time so keep an eye out for new watch faces.
+
+ORIGINAL DESIGNS
+Facer curates collections of original designs from talented watch face designers to bring you the most beautiful and dynamic faces available for Samsung Gear.
+
+PUBLISH YOUR WATCH FACE DESIGNS WITH FACER!
+Want to create your own watch face designs & publish them through Facer, reaching thousands of smartwatch users? If so, we’re looking for talented artists to join our growing community of Facer-certified designers. Find out more by contacting us at facerdesigners@little-labs.com
+
+DESIGN YOUR OWN WATCH FACE
+Make your own watch faces with our powerful web-based editor at www.facer.io/creator (note: view on your laptop or desktop for full functionality).
+
+Facer Creator Features include:
+-Import and edit any image you’d like
+-Included free watch hands and weather icon collection
+-Large custom font collections
+-Numerous Time and Date layouts
+-Interactive and Animated Design capabilities
+-Weather Conditions with Fahrenheit and Celsius support
+-Battery Level, Step Counter, Wifi Indicator, and Dynamic Backgrounds
+
+CONNECT
+-Facer Creator & Community: www.facer.io
+-Google+ Community: https://plus.google.com/communities/107456884368395361653
+-Twitter: https://twitter.com/GetFacer
+-Instagram: https://instagram.com/getfacer/
+
+        ЯЗЫК — РУС
+
+Facer Companion для Samsung Watches 5.2.0 от Little Labs
+Для серии Gear S3
+
+ВАЖНО: Если у вас установлена ​​версия 4.2.6 или ниже сопутствующего приложения, вам необходимо удалить его с вашего устройства Gear перед обновлением. Проверить версию можно в разделе настроек в меню, доступном при тройном касании.
+
+Facer, платформа для циферблатов №1, наконец-то доступна для Samsung Gear S2 и Gear S3 на Tizen!
+
+Советы по установке для пользователей Gear S3 и Gear S2:
+- Загрузите и установите приложение «Facer» из магазина приложений Google Play.
+- Убедитесь, что ваши Gear S3 или Gear S2 подключены к смартфону через приложение «Samsung Gear», и Bluetooth включен как на телефоне, так и на умных часах.
+- Загрузите и установите «Facer Companion for Gear S2 & S3» из магазина приложений Samsung Galaxy.
+- Нажмите и удерживайте на умных часах Gear S2/S3 и прокрутите, чтобы выбрать «Facer» в качестве циферблата.
+- Откройте приложение Facer на своем телефоне и наслаждайтесь всеми возможностями Facer с более чем 10 000 циферблатов или создавайте свои собственные, используя наш всемирно известный Facer Creator на сайте www.facer.io/creator.
+
+Facer — это лучшая платформа для персонализации умных часов. Facer предлагает все необходимое для настройки и персонализации ваших умных часов Samsung Gear S3/S2, включая тысячи бесплатных и премиум-циферблатов от ведущих художников и брендов. Вы даже можете создавать свои собственные циферблаты и делиться ими со всем миром, используя инструмент создания. Не ограничивайтесь стандартными настройками, начните персонализировать свой стиль уже сегодня!
+
+ОБРАТНАЯ СВЯЗЬ И УСТРАНЕНИЕ НЕПОЛАДОК
+Если у вас возникли проблемы с использованием нашего приложения и циферблатов или вы чем-то недовольны, пожалуйста, дайте нам возможность исправить это, прежде чем выражать недовольство в виде оценок.
+- Вы можете отправить отзыв напрямую по адресу facer-support@little-labs.com
+- Если вам нравятся наши циферблаты, мы всегда будем рады положительному отзыву
+
+- ТЫСЯЧИ ЦИФЕРБЛАТОВ
+Самый большой единый ресурс с бесплатными и платными циферблатами, в нашей обширной коллекции найдется что-то для каждого. Изучите самые новые и популярные циферблаты или воспользуйтесь новой функцией поиска, чтобы найти идеальный циферблат для вашего настроения.
+
+ЛУЧШИЕ БРЕНДЫ
+Найдите премиальные циферблаты от ведущих мировых брендов, таких как Tetris, Star Trek, Garfield, Ghostbusters, American Dad и многих других. Новые бренды добавляются постоянно, поэтому следите за обновлениями.
+
+ОРИГИНАЛЬНЫЕ ДИЗАЙНЫ
+Facer собирает коллекции оригинальных дизайнов от талантливых дизайнеров циферблатов, чтобы предложить вам самые красивые и динамичные циферблаты для Samsung Gear.
+
+ОПУБЛИКУЙТЕ СВОИ ДИЗАЙНЫ ЦИФЕРБЛАТОВ С FACER!
+Хотите создавать собственные дизайны циферблатов и публиковать их через Facer, охватывая тысячи пользователей умных часов? Если да, то мы ищем талантливых художников, которые присоединятся к нашему растущему сообществу сертифицированных дизайнеров Facer. Узнайте больше, связавшись с нами по адресуfacerdesigners@little-labs.com
+
+СОЗДАЙТЕ СВОЙ СОБСТВЕННЫЙ ЦИФЕРБЛАТ
+Создавайте собственные циферблаты с помощью нашего мощного веб-редактора на сайте www.facer.io/creator (примечание: для полной функциональности просмотрите редактор на ноутбуке или настольном компьютере).
+
+Возможности Facer Creator включают:
+- Импорт и редактирование любых изображений
+- Включенная бесплатная коллекция стрелок и иконок погоды
+- Большие коллекции пользовательских шрифтов -
+Многочисленные макеты времени и даты
+- Интерактивные и анимированные возможности дизайна
+- Погодные условия с поддержкой градусов Фаренгейта и Цельсия -
+Уровень заряда батареи, счетчик шагов, индикатор Wi-Fi и динамические фоны
+
+ПОДКЛЮЧАЙТЕСЬ
+- Facer Creator и сообщество: www.facer.io
+- Сообщество Google+: https://plus.google.com/communities/107456884368395361653
+- Twitter: https://twitter.com/GetFacer
+- Instagram: https://instagram.com/getfacer/

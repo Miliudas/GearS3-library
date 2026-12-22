@@ -1,0 +1,35 @@
+       LANGUAGE — ENGLISH
+
+PassHolder 1.3.1 by Pass Holder​
+For the Gear S3 series
+
+PassHolder Galaxy Watch is the app that, together with PassHolder for Android, allows you to use PkPass, electronic pass, for boarding your flight, accessing movies and other events with your ticket, redeeming a coupon. And much more!
+
+Shows passes on your wearable to use them directly from your wrist. Showing the QR code (and many other barcode formats) associated with your pass, along with the relevant information.
+__________________
+
+Be aware that to avoid unnecessary usage of resources from your wearable, expired passes won't be synchronized. Additionally and also to prevent excessive data transfer, unless you deactivate "Synchronize active passes only" in Settings, only passes in your Active tag list will be uploaded to your Samsung watch.
+__________________
+
+PassHolder is a free app to synchronize your passes, but to enjoy further capabilities there is also Premium option that you can upgrade with your Phone app.
+__________________
+
+For more information, visit our webpage: https://www.pass-holder.com
+
+        ЯЗЫК — РУС
+
+PassHolder 1.3.1 от Pass Holder
+Для серии Gear S3
+
+Приложение PassHolder для Galaxy Watch, совместно с PassHolder для Android, позволяет использовать электронный пропуск PkPass для посадки на рейс, доступа в кино и на другие мероприятия, использования купонов и многого другого!
+
+Пропуска отображаются на вашем носимом устройстве, позволяя использовать их прямо с запястья. Отображается QR-код (и множество других форматов штрихкодов), связанный с вашим пропуском, а также соответствующая информация.
+__________________
+
+Обратите внимание, что во избежание ненужного использования ресурсов вашего носимого устройства, просроченные пропуска не будут синхронизироваться. Кроме того, чтобы предотвратить чрезмерную передачу данных, если вы не отключите опцию «Синхронизировать только активные пропуска» в настройках, на ваши часы Samsung будут загружаться только пропуска из вашего списка активных тегов.
+__________________
+
+PassHolder — это бесплатное приложение для синхронизации пропусков, но для расширения возможностей доступна также премиум-версия, которую можно обновить вместе с приложением на телефоне.
+__________________
+
+Для получения дополнительной информации посетите наш веб-сайт: https://www.pass-holder.com
