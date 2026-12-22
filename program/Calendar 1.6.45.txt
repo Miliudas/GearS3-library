@@ -1,0 +1,17 @@
+       LANGUAGE — ENGLISH
+
+Calendar 1.6.45 by Samsung Electronics Co., Ltd.​
+For the Gear S3 series
+
+Use calendar on Samsung Gear
+- You can register your schedules such as meetings/appointments on the Gear
+- The calendar of a connected smartphone are automatically synchronized to Gear
+
+        ЯЗЫК — РУС
+
+Календарь 1.6.45 от Samsung Electronics Co., Ltd.
+Для серии Gear S3
+
+Используйте календарь на Samsung Gear
+— вы можете регистрировать свои расписания, такие как встречи/запланированные дела, в Gear
+. Календарь подключенного смартфона автоматически синхронизируется с Gear.
