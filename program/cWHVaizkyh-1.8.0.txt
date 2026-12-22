@@ -1,3 +1,20 @@
+       LANGUAGE — ENGLISH
+       
+Air365 - Location based air quality level 1.8.0 by TecAce Software Ltd
+
+​
+If you have any questions or feedback,
+please visit tecace.com/support and help us build better apps for you!
+
+▢ What's New
+- Version 1.8.0 : This update includes performance improvements and bug fixes.
+
+Air365 is the first air quality app for Samsung Gear. It is simple, fast and easy to use. Just run the app and it will find your location's air quality in seconds. You don't need to type the city name or zip code. Traveling or just curious what the air quality is for other regions? Air365 offers Map view option to allow users to navigate through map to find air quality around the world. That's not all, Air365 will notify users with regional severe weather warnings.
+
+https://www.tecace.com/air365/
+
+        ЯЗЫК — РУС
+        
 Air365 — система определения уровня качества воздуха 1.8.0 на основе местоположения, разработанная компанией TecAce Software Ltd.
 
 ▢ Что нового
