@@ -1,0 +1,23 @@
+       LANGUAGE — ENGLISH
+
+Speedometer for Gear shows current speed via GPS. It also saves journeys such as speed, duration, distance if customer save the records.
+
+Enjoy Gear S3 more usefully via Speedometer during outdoor activity.
+
+- unit : km/h, mile/h
+- journey : Graph, Top speed, Average speed, Distance, Total time
+
+* Related to GPS signal status, there may be some time delay for initiating location and an inaccuracy while low speed (~10km).
+Because standalone mode will significantly increase power consumption, Speedometer's maximum usage time is 3 hours.
+
+        ЯЗЫК — РУС
+
+Спидометр для Gear отображает текущую скорость через GPS. Он также сохраняет данные о поездках, такие как скорость, продолжительность и расстояние, если пользователь сохраняет записи.
+
+Используйте спидометр на Gear S3 более эффективно во время активного отдыха на природе.
+
+- Единицы измерения: км/ч, мили/ч
+- Поездки: График, Максимальная скорость, Средняя скорость, Расстояние, Общее время
+
+* В зависимости от состояния сигнала GPS может наблюдаться некоторая задержка при определении местоположения и неточность при низкой скорости (~10 км/ч).
+Поскольку автономный режим значительно увеличивает энергопотребление, максимальное время работы спидометра составляет 3 часа.
