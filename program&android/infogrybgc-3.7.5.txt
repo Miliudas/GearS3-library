@@ -1,0 +1,30 @@
+         LANGUAGE — ENGLISH
+
+2FA Hub for Multiple Watches - Former GACW 3.7.5 by Oleg Gryb​
+
+The app allows creating and viewing 2FA TOTP Auth/2FA Tokens on Gear, Galaxy Watch, Android Wear, Fitbit and Android. It requires Android's companion, which should be installed separately on Android's phone. Please notice that while this app is free, the Android companion is not. The latter cost is $2 in Android's app store.
+
+There are two other similar apps in Samsung's App store, and the guidance below will help you selecting the right one:
+
+1. First client for 2FA TOTP without companion was created in 2015, supports many legacy devices such as Gear, Gear 2, Gear Neo, and Gear S, along with newer Gear S2 and Gear S3. Buy this application only is you need support for legacy devices. If you use S2, S3 or Galaxy Watch, consider other two choices.
+
+2. Client for 2FA TOTP with Companion was created in 2017, supports Gear S2, S3 and Galaxy Watch only, and requires Android's companion to work. Use this app if you use S2, S3 pr Galaxy, like additional Android's companion features such as bar code scanning and backups, and don't need support for Android's Wear devices.
+
+3. "GACW - 2FA TOTP Client for Gear, Wear, Android" was created in 2018, has the same functionality as
+"Client for 2FA TOTP with Companion", but in addition, it also supports Android's Wear devices. Use this app if you have Gear S2, S3 or Galaxy Watch and need support for Android's Wear or Fitbit watches as well.
+
+         ЯЗЫК — РУС
+
+Центр двухфакторной аутентификации для нескольких часов — бывшая версия GACW 3.7.5 от Олега Гриба.
+Для серии Gear S2/S3
+
+Приложение позволяет создавать и просматривать токены двухфакторной аутентификации TOTP (2FA TOTP) на устройствах Gear, Galaxy Watch, Android Wear, Fitbit и Android. Для его работы требуется приложение Android Companion, которое необходимо установить отдельно на телефон Android. Обратите внимание, что хотя это приложение бесплатное, приложение Android Companion платное. Последнее стоит 2 доллара в магазине приложений Android.
+
+В магазине приложений Samsung есть еще два похожих приложения, и приведенная ниже инструкция поможет вам выбрать подходящее:
+
+1. Первый клиент для двухфакторной аутентификации TOTP без Companion был создан в 2015 году и поддерживает многие устаревшие устройства, такие как Gear, Gear 2, Gear Neo и Gear S, а также более новые Gear S2 и Gear S3. Приобретайте это приложение только в том случае, если вам нужна поддержка устаревших устройств. Если вы используете S2, S3 или Galaxy Watch, рассмотрите два других варианта.
+
+2. Клиент для двухфакторной аутентификации TOTP с Companion был создан в 2017 году, поддерживает только Gear S2, S3 и Galaxy Watch и для работы требует приложения Android Companion. Используйте это приложение, если вы используете S2, S3 или Galaxy Watch и вам нужны дополнительные функции Android, такие как сканирование штрих-кодов и резервное копирование, и вам не нужна поддержка устройств Android Wear.
+
+3. Приложение "GACW - 2FA TOTP Client for Gear, Wear, Android" было создано в 2018 году и имеет ту же функциональность, что и
+"Client for 2FA TOTP with Companion", но, кроме того, оно также поддерживает устройства Android Wear. Используйте это приложение, если у вас есть Gear S2, S3 или Galaxy Watch и вам также нужна поддержка часов Android Wear или Fitbit.
