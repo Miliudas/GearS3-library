@@ -1,0 +1,63 @@
+      LANGUAGE — ENGLISH
+
+SmartThings 1.4.41 by Samsung Electronics Co., Ltd.​
+For the Gear S3 series
+
+You can control your device easily and quickly using SmartThings on your wrist.
+You can check and control the status of various devices such as smart devices, home appliances,
+TV, speakers registered in the server from outside.
+
+[ Main Features ]
+- Can check and control the status of the devices registered to the server remotely.
+- Can check the status of the device list according to the location.
+- Various devices can be grouped together in one mode to operate at once.
+- Operate the device automatically with time condition and device operating conditions.
+- The notification allows you to receive status information from the device.
+- The Bezel makes it easy and convenient to control the device.
+
+※ SmartThings Widget has been added to make devices easier and faster to access.
+※ You can use this after installing the SmartThings app on Android 6.0+ phones.
+※ Registering/deleting device to the server is possible in SmartThings on phone.
+※ Some devices for SmartThings on phone may not be available in SmartThings on Watch.
+
+The following permissions are required for the app service. For optional permissions, the default functionality of the service is turned on, but not allowed.
+[Required permissions]
+- Permission group name : Account, Media Storage
+
+Account: User account informaiton permission needed for accessing service.
+Media Storage: Store device list and infomaton to local device which was registered by user in server.
+
+If your system software version is lower than Tizen 4.0, please update the software to configure App permissions.
+Previously allowed permissions can be reset on Apps menu in device settings after software update.
+
+        ЯЗЫК — РУС
+
+SmartThings 1.4.41 от Samsung Electronics Co., Ltd.
+Для серии Gear S3
+
+С помощью SmartThings на запястье вы можете легко и быстро управлять своим устройством.
+Вы можете проверять и контролировать состояние различных устройств, таких как умные гаджеты, бытовая техника,
+телевизоры, колонки, зарегистрированные на сервере, извне.
+
+[Основные функции]
+- Возможность удаленной проверки и управления состоянием устройств, зарегистрированных на сервере.
+- Возможность проверки состояния списка устройств в зависимости от местоположения.
+- Возможность группировать различные устройства в одном режиме для одновременной работы.
+- Автоматическое управление устройством в зависимости от времени и условий работы устройства.
+- Уведомления позволяют получать информацию о состоянии устройства.
+- Безель упрощает и делает более удобным управление устройством.
+
+※ Добавлен виджет SmartThings для более удобного и быстрого доступа к устройствам.
+※ Вы можете использовать его после установки приложения SmartThings на телефоны Android 6.0 и выше.
+※ Регистрация/удаление устройств на сервере возможна в SmartThings на телефоне.
+※ Некоторые устройства для SmartThings на телефоне могут быть недоступны в SmartThings на часах.
+
+Для работы приложения требуются следующие разрешения. Для дополнительных разрешений функциональность службы по умолчанию включена, но не разрешена.
+[Требуемые разрешения]
+- Имя группы разрешений: Учетная запись, Хранилище мультимедиа
+
+. Учетная запись: Для доступа к службе требуется разрешение на доступ к информации об учетной записи пользователя.
+Хранилище мультимедиа: Сохранение списка устройств и информации на локальном устройстве, зарегистрированном пользователем на сервере.
+
+Если версия вашего системного программного обеспечения ниже Tizen 4.0, обновите программное обеспечение, чтобы настроить разрешения приложений.
+Ранее разрешенные разрешения можно сбросить в меню «Приложения» в настройках устройства после обновления программного обеспечения.

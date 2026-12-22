@@ -1,0 +1,27 @@
+       LANGUAGE — ENGLISH
+
+Voice Recorder 2.0.8 by Samsung Electronics Co., Ltd.​
+For the Gear S3 series
+
+Voice Recorder app records your voice and you can easily find the recorded memos on your Galaxy Watch. You can also convert it to text. Recordings will be copied to the Android mobile device too.
+
+The following permissions are required for the app service. For optional permissions, the default functionality of the service is turned on, but not allowed.
+[Required permissions]
+- Storage permission : Allow Voice Memo access to storage permission.
+- Microphone permission : Allow Voice Memo access to Microphone permission.
+
+Previously allowed permissions can be reset on Apps menu in device settings after software update.
+
+        ЯЗЫК — РУС
+
+Диктофон 2.0.8 от Samsung Electronics Co., Ltd.
+Для серии Gear S3
+
+Приложение «Диктофон» записывает ваш голос, и вы можете легко найти записанные заметки на своих часах Galaxy Watch. Вы также можете преобразовать их в текст. Записи также будут скопированы на мобильное устройство Android.
+
+Для работы приложения требуются следующие разрешения. Для дополнительных разрешений функциональность службы по умолчанию включена, но не разрешена.
+[Требуемые разрешения]
+- Разрешение на доступ к хранилищу: Разрешить приложению «Диктофон» доступ к хранилищу.
+- Разрешение на доступ к микрофону: Разрешить приложению «Диктофон» доступ к микрофону.
+
+Ранее разрешенные разрешения можно сбросить в меню «Приложения» в настройках устройства после обновления программного обеспечения.

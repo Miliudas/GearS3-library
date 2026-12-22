@@ -1,0 +1,59 @@
+       LANGUAGE — ENGLISH
+
+PPT Controller 1.4.45 by Samsung Electronics Co., Ltd.​
+For the Gear S3 series
+
+Get successful presentation and cheers with PPT controller
+The PPT controller provides the ability to control slideshows
+It's really cool and smart
+
+[ Features ]
+1. Controlling PPT Slides
+- Press the slideshow and control the slides
+- Movement : press '>' for next page, press '<' for previous page
+- The Bezel can also be used to control slide pages
+- Press the stop and finish the slideshow
+- Check the duration of the presentation
+- Select the file using TouchPAD
+
+2. Additional features
+- Set the time at which you would like to end the presentation for vibration feedback
+- Set the time of the interval for vibration feedback
+
+[ How to connect your computer and your gear through the Bluetooth ]
+1. Press connect button to make the computer searchable for 5 minutes
+2. Search the Gear device on your computer as a bluetooth device
+3. Select the gear and exchange the passkey
+4. Complete the connection by following the steps on your screen
+
+Your precious presentation! Wish you success!
+
+        ЯЗЫК — РУС
+
+Контроллер PPT 1.4.45 от Samsung Electronics Co., Ltd.
+Для серии Gear S3
+
+Создайте успешную презентацию и поднимите настроение с помощью контроллера PPT!
+Контроллер PPT позволяет управлять слайд-шоу.
+Это действительно круто и умно!
+
+[Особенности]
+1. Управление слайдами PPT
+- Нажмите кнопку слайд-шоу и управляйте слайдами
+- Перемещение: нажмите «>» для перехода на следующую страницу, нажмите «<» для перехода на предыдущую страницу
+- Рамку также можно использовать для управления страницами слайдов
+- Нажмите кнопку «Стоп» и завершите слайд-шоу
+- Проверьте продолжительность презентации
+- Выберите файл с помощью сенсорной панели
+
+2. Дополнительные функции
+- Установите время окончания презентации для виброотклика
+- Установите интервал времени для виброотклика
+
+[Как подключить компьютер и устройство Gear через Bluetooth]
+1. Нажмите кнопку «Подключить», чтобы компьютер был доступен для поиска в течение 5 минут.
+2. Найдите устройство Gear на вашем компьютере как устройство Bluetooth.
+3. Выберите устройство Gear и обменяйтесь паролем.
+4. Завершите подключение, следуя инструкциям на экране.
+
+Ваша ценная презентация! Желаем вам успехов!
